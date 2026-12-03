@@ -82,7 +82,7 @@ My goal is to develop strong programming fundamentals and learn how to build com
 
 ## 6. Mentor and Guidance Plan
 
-**Mentor:** To be confirmed — add the name of a CSE faculty member or senior student after getting their permission.
+**Mentor:** Ahmad Feroz
 
 **Guidance Plan:**
 - Discuss progress with the mentor every month.
